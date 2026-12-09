@@ -22,6 +22,14 @@ The deployable static files are written to `build/`. They can also be served by 
 python3 -m http.server 8000 --directory build --bind 0.0.0.0
 ```
 
+## Linting
+
+Run Oxlint to check JavaScript files.
+
+```sh
+npm run lint
+```
+
 ## Formatting
 
 Files are formatted with [Oxfmt](https://oxc.rs/docs/guide/usage/formatter).
