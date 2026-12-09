@@ -22,6 +22,15 @@ The deployable static files are written to `build/`. They can also be served by 
 python3 -m http.server 8000 --directory build --bind 0.0.0.0
 ```
 
+## Formatting
+
+Files are formatted with [Oxfmt](https://oxc.rs/docs/guide/usage/formatter).
+
+```sh
+npm run format        # format files in place
+npm run format:check  # check formatting without writing
+```
+
 ## License
 
 [MIT](LICENSE)
